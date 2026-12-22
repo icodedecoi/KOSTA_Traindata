@@ -1,0 +1,5 @@
+AI Git
+
+git add .
+git commit -m "total third commit"
+git push origin main
